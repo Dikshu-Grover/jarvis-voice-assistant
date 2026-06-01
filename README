@@ -1,0 +1,42 @@
+# Jarvis Voice Assistant
+
+A lightweight desktop voice assistant built with Python.
+
+## Features
+
+* Voice command recognition
+* Text-to-speech responses
+* Open desktop applications
+* Open websites instantly
+* Google search integration
+* Time and date queries
+* Modular project structure
+
+## Technologies Used
+
+* Python
+* SpeechRecognition
+* Pyttsx3
+* Webbrowser
+* macOS Automation
+
+## Example Commands
+
+* "Open Chrome"
+* "Open Spotify"
+* "What time is it?"
+* "What's today's date?"
+* "Search Python tutorials"
+
+## Future Improvements
+
+* Gemini/OpenAI integration
+* Weather updates
+* Email automation
+* Smart home controls
+* Wake word detection
+
+## Author
+
+Dikshu Grover
+Aspiring AI Engineer | Building practical AI-powered applications
