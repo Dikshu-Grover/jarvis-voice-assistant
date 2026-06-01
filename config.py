@@ -31,4 +31,5 @@ WEBSITES = {
     "chatgpt": "https://chatgpt.com",
     "chat gpt": "https://chatgpt.com",
     "chat g p t": "https://chatgpt.com",
+    "chat": "https://chatgpt.com",
 }
