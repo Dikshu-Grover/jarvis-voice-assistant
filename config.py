@@ -28,6 +28,7 @@ WEBSITES = {
     "instagram": "https://instagram.com",
     "facebook": "https://facebook.com",
     "twitter": "https://x.com",
-    "chatgpt": "https://chat.openai.com",
-    "chat ": "https://chat.openai.com",
+    "chatgpt": "https://chatgpt.com",
+    "chat gpt": "https://chatgpt.com",
+    "chat g p t": "https://chatgpt.com",
 }
